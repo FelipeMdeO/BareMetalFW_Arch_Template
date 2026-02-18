@@ -1,0 +1,67 @@
+---
+# clang-format configuration based on Barr C Coding Standard 2018
+# Reference: https://barrgroup.com/embedded-systems/books/embedded-c-coding-standard
+
+BasedOnStyle: LLVM
+
+# Indentation (Modified: 2 spaces instead of Barr's 4 spaces)
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+ContinuationIndentWidth: 2
+
+# Line length (Rule 2.3: 80 characters max)
+ColumnLimit: 80
+
+# Braces (Rule 3.1a: Opening brace on same line for functions, on new line for control)
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterControlStatement: false
+  AfterStruct: true
+  AfterUnion: true
+  AfterEnum: true
+  BeforeElse: false
+  BeforeCatch: false
+
+# Function formatting
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+
+# Alignment
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignTrailingComments: true
+AlignOperands: true
+
+# Pointer alignment (Rule 4.3: Asterisk with type)
+PointerAlignment: Left
+
+# Spacing
+SpaceAfterCStyleCast: true
+SpaceBeforeParens: ControlStatements
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+SpaceBeforeAssignmentOperators: true
+
+# Include formatting
+IncludeBlocks: Preserve
+SortIncludes: false
+
+# Other formatting
+IndentCaseLabels: false
+KeepEmptyLinesAtTheStartOfBlocks: false
+MaxEmptyLinesToKeep: 1
+
+# Comments
+ReflowComments: true
+SpacesBeforeTrailingComments: 2
+
+# Breaking
+BinPackArguments: true
+BinPackParameters: true
+AlwaysBreakAfterReturnType: None
+AlwaysBreakBeforeMultilineStrings: false
